@@ -1,0 +1,10 @@
+{
+  "name": "family-support-guide",
+  "version": "1.0.0",
+  "description": "자살 시도자와 가족이 받을 수 있는 대한민국 공식 상담·치료비·생계·돌봄 지원제도 안내 사이트",
+  "private": true,
+  "scripts": {
+    "test": "node tests/verify.mjs"
+  },
+  "license": "MIT"
+}
